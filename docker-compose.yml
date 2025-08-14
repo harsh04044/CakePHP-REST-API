@@ -1,0 +1,38 @@
+version: "3.9"
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cms_api_app
+    ports:
+      - "8080:80"
+    volumes:
+      - ./:/var/www/html
+    depends_on:
+      - db
+    environment:
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_USERNAME: cakephp
+      DB_PASSWORD: cakephp
+      DB_DATABASE: cms_api
+      TEST_DB_DATABASE: cms_api
+
+  db:
+    image: mariadb:10.11
+    container_name: cms_api_db
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: root
+      MARIADB_DATABASE: cms_api
+      MARIADB_USER: cakephp
+      MARIADB_PASSWORD: cakephp
+    ports:
+      - "3307:3306"
+    volumes:
+      - mariadb_data:/var/lib/mysql
+
+volumes:
+  mariadb_data:
