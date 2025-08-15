@@ -55,3 +55,4 @@ class AuthorsController extends AppApiController
         }
     }
 }
+// set explicit JSON response headers
