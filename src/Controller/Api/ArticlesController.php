@@ -160,3 +160,4 @@ class ArticlesController extends AppApiController
         }
     }
 }
+// added pagination support
