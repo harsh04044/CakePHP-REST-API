@@ -22,3 +22,4 @@ class Article extends Entity
         'modified' => true,
     ];
 }
+// added _links virtual field
