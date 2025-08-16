@@ -55,3 +55,4 @@ return function (RouteBuilder $routes): void {
         $builder->connect('/categories/:id/articles', ['controller' => 'Categories', 'action' => 'articles', 'prefix' => 'Api'], ['_method' => 'GET', 'pass' => ['id'], 'id' => '\d+']);
     });
 };
+// api/v1 prefix routes
