@@ -159,3 +159,4 @@ class ArticlesTable extends Table
         return $query->count() > 0;
     }
 }
+// added findPublished custom finder
