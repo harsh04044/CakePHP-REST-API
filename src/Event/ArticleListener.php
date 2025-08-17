@@ -41,3 +41,4 @@ class ArticleListener implements EventListenerInterface
         Log::write('info', sprintf('Notify publication: "%s" by %s', $title, $authorName), ['scope' => ['notifications']]);
     }
 }
+// cache invalidation on save
