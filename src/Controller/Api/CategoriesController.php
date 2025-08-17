@@ -54,3 +54,4 @@ class CategoriesController extends AppApiController
         }
     }
 }
+// nested articles route support
