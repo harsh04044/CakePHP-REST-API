@@ -44,3 +44,4 @@ class ArticlesRecountCommand extends Command
         return static::CODE_SUCCESS;
     }
 }
+// dry-run flag
