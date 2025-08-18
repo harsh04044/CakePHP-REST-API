@@ -52,3 +52,4 @@ class ArticlesArchiveOldCommand extends Command
         return static::CODE_SUCCESS;
     }
 }
+// configurable age threshold
