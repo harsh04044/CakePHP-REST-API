@@ -7,3 +7,4 @@ parameters:
         - src/
     excludePaths:
         - src/Console/Installer.php
+# level raised to 6
